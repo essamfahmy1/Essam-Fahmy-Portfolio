@@ -1161,15 +1161,36 @@ ul {
     padding: 36px;
 }
 
+.edu-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 .edu-icon-wrapper {
-    width: 64px;
-    height: 64px;
+    width: 96px;
+    height: 96px;
     flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: var(--radius);
-    background: var(--color-accent-subtle);
+    overflow: hidden;
+}
+
+.edu-icon-wrapper.edu-icon-light {
+    background: #fff;
+}
+
+.edu-icon-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.edu-icon-wrapper.edu-icon-light img {
+    object-fit: contain;
+    padding: 16px;
 }
 
 .edu-icon-wrapper i {
