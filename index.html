@@ -1,67 +1,59 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
     <meta charset="UTF-8" />
+    <script>document.documentElement.classList.remove('no-js');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Essam Fahmy - Full Stack Developer | Portfolio</title>
-    <meta name="description" content="Essam Fahmy is a Full Stack Developer building scalable, high-performance applications across the full stack. Explore projects, experience, and skills. Based in London, Ontario, Canada." />
-    <meta name="keywords" content="Essam Fahmy, Full Stack Developer, Software Engineer, React, Node.js, C#, .NET, TypeScript, JavaScript, Azure, AWS, Docker, Portfolio, London Ontario" />
+    <title>Essam Fahmy - Full Stack Software Developer | Portfolio</title>
+    <meta name="description" content="Essam Fahmy is a full stack software developer in London, Ontario, building web platforms, internal tools and AI-assisted workflows with TypeScript, React, Node.js, C# and the cloud." />
+    <meta name="keywords" content="Essam Fahmy, Full Stack Developer, Software Engineer, TypeScript, React, Next.js, Node.js, C#, ASP.NET Core, PostgreSQL, AWS, Docker, LLM, Portfolio, London Ontario" />
     <meta name="author" content="Essam Fahmy" />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#0a0a0f" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0b0e" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="google-site-verification" content="Tdeml8xzF7yA4C563Ic2MuAyXlPFzTx_V_mOaO2rRXE" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Essam Fahmy - Full Stack Developer" />
-    <meta property="og:description" content="Full Stack Developer building scalable, high-performance applications across the full stack - from elegant UIs to robust back-end systems." />
+    <meta property="og:title" content="Essam Fahmy - Full Stack Software Developer" />
+    <meta property="og:description" content="Full stack developer building web platforms, internal tools and AI-assisted workflows that real businesses run on." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.essamfahmy.com" />
-    <meta property="og:image" content="https://www.essamfahmy.com/img/essamfahmy.jpg" />
-    <meta property="og:site_name" content="Essam Fahmy Portfolio" />
+    <meta property="og:image" content="https://www.essamfahmy.com/img/essamfahmy.webp" />
+    <meta property="og:site_name" content="Essam Fahmy" />
     <meta property="og:locale" content="en_CA" />
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Essam Fahmy - Full Stack Developer" />
-    <meta name="twitter:description" content="Full Stack Developer building scalable, high-performance applications across the full stack - from elegant UIs to robust back-end systems." />
-    <meta name="twitter:image" content="https://www.essamfahmy.com/img/essamfahmy.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Essam Fahmy - Full Stack Software Developer" />
+    <meta name="twitter:description" content="Full stack developer building web platforms, internal tools and AI-assisted workflows that real businesses run on." />
+    <meta name="twitter:image" content="https://www.essamfahmy.com/img/essamfahmy.webp" />
 
-    <!-- Canonical -->
     <link rel="canonical" href="https://www.essamfahmy.com" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b4dff'/><text x='50' y='67' font-size='50' font-family='system-ui,sans-serif' font-weight='700' letter-spacing='-3' fill='white' text-anchor='middle'>EF</text></svg>" />
 
-    <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text x='50' y='68' font-size='60' font-family='system-ui' font-weight='700' fill='white' text-anchor='middle'>EF</text></svg>" />
-
-    <!-- Fonts (non-render-blocking) -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
-
-    <!-- Font Awesome (non-render-blocking) -->
-    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
 
     <link rel="stylesheet" href="css/main.css" />
 
-    <!-- Structured Data -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Essam Fahmy",
         "url": "https://www.essamfahmy.com",
-        "image": "https://www.essamfahmy.com/img/essamfahmy.jpg",
-        "jobTitle": "Full Stack Developer",
-        "alumniOf": {
-            "@type": "CollegeOrUniversity",
-            "name": "Fanshawe College"
-        },
-        "knowsAbout": ["React", "Node.js", "C#", ".NET", "TypeScript", "JavaScript", "ASP.NET Core", "SQL Server", "Azure", "AWS", "Docker", "Electron"],
-        "sameAs": [
-            "https://www.linkedin.com/in/essamfahmy"
+        "image": "https://www.essamfahmy.com/img/essamfahmy.webp",
+        "jobTitle": "Full Stack Software Developer",
+        "email": "mailto:essamfahmy1@outlook.com",
+        "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Western University" },
+            { "@type": "CollegeOrUniversity", "name": "Fanshawe College" }
         ],
+        "knowsAbout": ["TypeScript", "React", "Next.js", "Node.js", "C#", "ASP.NET Core", "Angular", "PostgreSQL", "SQL Server", "AWS", "Docker", "Electron", "LLM APIs", "RAG"],
+        "sameAs": ["https://www.linkedin.com/in/essamfahmy"],
         "address": {
             "@type": "PostalAddress",
             "addressLocality": "London",
@@ -72,555 +64,325 @@
     </script>
 </head>
 <body>
-    <!-- Animated background canvas -->
-    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <!-- Navigation -->
-    <nav class="nav" id="nav">
+    <nav class="nav" id="nav" aria-label="Primary">
         <div class="nav-inner">
-            <a href="#" class="nav-logo" aria-label="Essam Fahmy - Home">
-                <span class="logo-text">EF</span>
-                <span class="logo-dot"></span>
-            </a>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-                <span class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </span>
+            <a href="#top" class="nav-logo" aria-label="Essam Fahmy, back to top">Essam Fahmy</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span>
             </button>
-            <ul class="nav-links" id="navLinks" role="navigation">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#skills">Skills</a></li>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#work">Work</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#education">Education</a></li>
-                <li><a href="#contact" class="nav-cta">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Get in touch</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero -->
-    <header class="hero" id="hero">
-        <div class="hero-glow" aria-hidden="true"></div>
-        <div class="hero-content">
-            <div class="hero-text">
-                <div class="hero-badge fade-up">
-                    <span class="status-dot"></span>
-                    Available for opportunities
+    <main id="main">
+        <!-- Hero -->
+        <header class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        I build the software <em>real businesses</em> run on.
+                    </h1>
+                    <p class="hero-lede">
+                        I'm Essam. At Atlantic Ocean Salt I built the website, the operations platform and the
+                        AI document pipeline behind a 400,000-ton-a-year export business.
+                        Before that, I shipped quality-planning tools used by engineers at GM, Ford and Toyota.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="mailto:essamfahmy1@outlook.com" class="btn btn-primary">
+                            Email me
+                            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/essamfahmy" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                            LinkedIn
+                        </a>
+                    </div>
                 </div>
-                <h1 class="hero-name fade-up delay-1">
-                    Hi, I'm <span class="gradient-text">Essam Fahmy</span>
-                </h1>
-                <p class="hero-title fade-up delay-2">
-                    <span class="typing-wrapper">
-                        <span id="typingText">Full Stack Developer</span>
-                        <span class="cursor">|</span>
-                    </span>
-                </p>
-                <p class="hero-subtitle fade-up delay-3">I build scalable, high-performance applications across the full stack — from elegant UIs to robust back-end systems — using modern frameworks, languages, and cloud technologies.</p>
-                <div class="hero-actions fade-up delay-4">
-                    <a href="#contact" class="btn btn-primary">
-                        <i class="fas fa-paper-plane"></i>
-                        Get in Touch
-                    </a>
-                    <a href="#experience" class="btn btn-ghost">
-                        View My Work
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="hero-social fade-up delay-4">
-                    <a href="https://www.linkedin.com/in/essamfahmy" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="mailto:essamfahmy1@outlook.com" aria-label="Email Essam">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
+                <figure class="hero-photo">
+                    <img src="img/essamfahmy.webp" alt="Portrait of Essam Fahmy" width="340" height="425" fetchpriority="high" />
+                    <figcaption>Currently &mdash; Full Stack Software Engineer, Atlantic Ocean Salt Inc.</figcaption>
+                </figure>
             </div>
-            <div class="hero-visual fade-up delay-2">
-                <div class="hero-image-wrapper">
-                    <div class="hero-image-ring"></div>
-                    <div class="hero-image-ring ring-2"></div>
-                    <picture>
-                        <source srcset="img/essamfahmy.webp" type="image/webp" />
-                        <img src="img/essamfahmy.jpg" alt="Essam Fahmy - Full Stack Developer" width="400" height="400" loading="eager" fetchpriority="high" />
-                    </picture>
-                </div>
+
+            <div class="container">
+                <dl class="impact">
+                    <div class="impact-item">
+                        <dt>Faster API responses</dt>
+                        <dd>70%</dd>
+                        <p>p95 latency cut from 600&nbsp;ms to 180&nbsp;ms at Plexus</p>
+                    </div>
+                    <div class="impact-item">
+                        <dt>Organic traffic growth</dt>
+                        <dd>320%</dd>
+                        <p>from technical SEO, bringing in 100+ wholesale leads</p>
+                    </div>
+                    <div class="impact-item">
+                        <dt>Less manual data entry</dt>
+                        <dd>70%</dd>
+                        <p>with an LLM pipeline reading invoices and shipping documents</p>
+                    </div>
+                </dl>
             </div>
-        </div>
-        <div class="scroll-indicator fade-up delay-4">
-            <div class="mouse">
-                <div class="mouse-wheel"></div>
+        </header>
+
+        <!-- Experience -->
+        <section class="section" id="work" aria-labelledby="work-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num">01</span>
+                    <h2 id="work-title" class="section-title">Experience</h2>
+                </div>
+
+                <ol class="jobs">
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <p class="job-date">Sep 2025 &ndash; Present</p>
+                            <p class="job-place">Remote &middot; Contract</p>
+                        </div>
+                        <div class="job-body">
+                            <h3 class="job-title">Full Stack Software Engineer <span class="at">at</span> Atlantic Ocean Salt Inc.</h3>
+                            <p class="job-summary">Built and led the company's technology function from the ground up (architecture, vendors, budget and roadmap) for a salt exporter shipping 400,000+ metric tons a year to North America and Europe.</p>
+                            <ul class="job-points">
+                                <li>Launched the company website (Next.js, TypeScript, headless CMS) with a B2B quote-request flow; technical SEO grew organic traffic 320% and brought in 100+ wholesale leads.</li>
+                                <li>Built a full-stack operations platform for HR, scheduling, payroll, production metrics, suppliers and clients, used by 50+ staff across head office and the factory. Automated payroll cut processing from 3 days to 4 hours.</li>
+                                <li>Delivered real-time dashboards tracking output, yield and downtime per line, helping raise throughput 18%.</li>
+                                <li>Added an LLM pipeline that extracts data from supplier invoices and shipping documents, cutting manual data entry 70%. Secured the platform with RBAC, audit logs and automated backups, maintaining 99.9% uptime.</li>
+                            </ul>
+                            <ul class="stack" aria-label="Technologies">
+                                <li>Next.js</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li><li>AWS</li><li>LLM APIs</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <p class="job-date">May 2025 &ndash; Aug 2025</p>
+                            <p class="job-place">London, ON &middot; Co-op</p>
+                        </div>
+                        <div class="job-body">
+                            <h3 class="job-title">Software Developer &amp; Support Specialist <span class="at">at</span> Western University</h3>
+                            <p class="job-summary">Built and maintained a cross-platform point-of-service desktop app used by staff at campus IT service desks to handle walk-in requests.</p>
+                            <ul class="job-points">
+                                <li>Gathered requirements from service desk staff and shipped workflow and UI improvements in regular releases, refactoring legacy JavaScript into typed TypeScript modules and reusable React components.</li>
+                                <li>Added an offline mode with local SQLite caching and background sync, so service desks keep checking in clients during network outages and sync automatically once reconnected.</li>
+                                <li>Set up automatic app updates through GitHub Actions so new releases reach every workstation without manual installs, and wrote Jest and Cypress tests for core workflows.</li>
+                                <li>Resolved 1,500+ incidents across software, identity, VPN and enterprise systems, and managed accounts and MFA for thousands of users in Microsoft 365, Brightspace and Fortinet VPN.</li>
+                            </ul>
+                            <ul class="stack" aria-label="Technologies">
+                                <li>React</li><li>Electron</li><li>TypeScript</li><li>Node.js</li><li>SQLite</li><li>GitHub Actions</li><li>Jest</li><li>Cypress</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <p class="job-date">Jan 2024 &ndash; Dec 2024</p>
+                            <p class="job-place">London, ON &middot; Co-op</p>
+                        </div>
+                        <div class="job-body">
+                            <h3 class="job-title">Full Stack Developer <span class="at">at</span> Plexus International</h3>
+                            <p class="job-summary">Developed quality-planning software used by engineers at GM, Ford, Toyota and other automotive OEMs.</p>
+                            <ul class="job-points">
+                                <li>Built APQP, PFMEA and Control Plan features end to end, from SQL Server schema and REST APIs to Angular screens, working with AIAG to match industry quality standards.</li>
+                                <li>Cut p95 API response time 70% (600&nbsp;ms to 180&nbsp;ms) by fixing N+1 queries, adding indexes and caching.</li>
+                                <li>Built real-time collaborative editing with SignalR for 50+ concurrent users, and 25+ reusable TypeScript/DevExtreme components that halved new-screen build time.</li>
+                                <li>Fixed 270+ defects with QA and raised unit-test coverage from 38% to 75%, shrinking the bug backlog 60%. Worked in two-week sprints on a 10-person team, reviewing pull requests and managing 100+ Jira tickets.</li>
+                            </ul>
+                            <ul class="stack" aria-label="Technologies">
+                                <li>C#</li><li>ASP.NET Core</li><li>Angular</li><li>SQL Server</li><li>SignalR</li><li>TypeScript</li><li>DevExtreme</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
             </div>
-        </div>
-    </header>
+        </section>
 
-    <!-- About -->
-    <section class="section" id="about">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
-                <h2 class="section-title">Passionate about building <span class="gradient-text">impactful software</span></h2>
-            </div>
-            <div class="about-grid">
-                <div class="about-text reveal">
-                    <p class="about-lead">I'm a Full Stack Developer with hands-on experience building scalable, high-performance applications across multiple platforms. I specialize in creating elegant solutions that combine intuitive user interfaces with robust back-end systems.</p>
-                    <p>With expertise spanning full-stack web development, cross-platform applications, and cloud infrastructure, I focus on delivering clean, maintainable code and exceptional user experiences. My experience ranges from leading greenfield projects to optimizing legacy systems, with proven success in performance improvements, technical collaboration, and rapid problem-solving.</p>
-                    <div class="about-highlights">
-                        <div class="highlight">
-                            <i class="fas fa-rocket"></i>
-                            <span>Performance-driven development</span>
-                        </div>
-                        <div class="highlight">
-                            <i class="fas fa-layer-group"></i>
-                            <span>Full-stack expertise</span>
-                        </div>
-                        <div class="highlight">
-                            <i class="fas fa-cloud"></i>
-                            <span>Cloud-native solutions</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-stats reveal">
-                    <div class="stat-card">
-                        <div class="stat-number-wrapper">
-                            <span class="stat-number" data-target="270">0</span>
-                        </div>
-                        <span class="stat-label">Issues Resolved</span>
-                        <div class="stat-bar"><div class="stat-bar-fill" style="--fill-width: 90%"></div></div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number-wrapper">
-                            <span class="stat-number" data-target="70">0</span><span class="stat-suffix">%</span>
-                        </div>
-                        <span class="stat-label">Performance Gain</span>
-                        <div class="stat-bar"><div class="stat-bar-fill" style="--fill-width: 70%"></div></div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number-wrapper">
-                            <span class="stat-number" data-target="3">0</span><span class="stat-suffix">+</span>
-                        </div>
-                        <span class="stat-label">Years Experience</span>
-                        <div class="stat-bar"><div class="stat-bar-fill" style="--fill-width: 60%"></div></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="section" id="experience">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag"><i class="fas fa-briefcase"></i> Experience</span>
-                <h2 class="section-title">Where I've <span class="gradient-text">made an impact</span></h2>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker">
-                        <div class="timeline-dot"></div>
-                    </div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Software Developer &amp; Support Specialist Co-op</h3>
-                                <p class="timeline-company"><i class="fas fa-building"></i> Western University</p>
-                            </div>
-                            <span class="timeline-date">May 2025 — Aug 2025</span>
-                        </div>
-                        <ul class="timeline-details">
-                            <li>Designed and developed scalable cross-platform campus kiosk applications using React, Electron, TypeScript, and Node.js</li>
-                            <li>Resolved 1,500+ incidents across software, identity, VPN, and enterprise systems</li>
-                            <li>Administered identity lifecycle management and MFA for thousands of users, ensuring secure access</li>
-                            <li>Supported Microsoft 365, Brightspace LMS, and Fortinet VPN environments with troubleshooting and user support</li>
-                            <li>Utilized structured iOS test plans and Splunk log analysis to identify, document, and resolve application issues efficiently</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="mini-tag">React</span>
-                            <span class="mini-tag">Electron</span>
-                            <span class="mini-tag">TypeScript</span>
-                            <span class="mini-tag">Node.js</span>
-                            <span class="mini-tag">Splunk</span>
-                        </div>
-                    </div>
+        <!-- Projects -->
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num">02</span>
+                    <h2 id="projects-title" class="section-title">Selected project</h2>
                 </div>
 
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker">
-                        <div class="timeline-dot"></div>
-                    </div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Full Stack Developer Co-op</h3>
-                                <p class="timeline-company"><i class="fas fa-building"></i> Plexus International</p>
-                            </div>
-                            <span class="timeline-date">Jan 2024 — Dec 2024</span>
+                <a href="https://crownehr.netlify.app/" target="_blank" rel="noopener noreferrer" class="project reveal">
+                    <div class="project-frame" aria-hidden="true">
+                        <div class="frame-bar">
+                            <span class="frame-dots"><i></i><i></i><i></i></span>
+                            <span class="frame-url">crownehr.netlify.app</span>
                         </div>
-                        <ul class="timeline-details">
-                            <li>Developed software for manufacturing engineers at leading automotive companies including GM, Ford, Toyota, and Honda</li>
-                            <li>Enhanced back-end system performance by 70% through ASP.NET Core, C#, and optimized SQL Server queries</li>
-                            <li>Led implementation of real-time communication using Signal-R with instantaneous updates and data synchronization</li>
-                            <li>Built intuitive, high-performance UIs using TypeScript, LESS, SCSS, and DevExtreme components</li>
-                            <li>Collaborated with QA teams to resolve 270+ software issues, reducing bug backlog by 60% with 100+ Jira tickets managed</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="mini-tag">C#</span>
-                            <span class="mini-tag">ASP.NET Core</span>
-                            <span class="mini-tag">SQL Server</span>
-                            <span class="mini-tag">SignalR</span>
-                            <span class="mini-tag">TypeScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker">
-                        <div class="timeline-dot"></div>
-                    </div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Apple Technical Support Representative</h3>
-                                <p class="timeline-company"><i class="fas fa-building"></i> Transcom</p>
-                            </div>
-                            <span class="timeline-date">Dec 2020 — Dec 2021</span>
-                        </div>
-                        <ul class="timeline-details">
-                            <li>Successfully handled and resolved over 1,000 customer calls and technical issues, meeting performance targets</li>
-                            <li>Researched and developed effective solutions using technical manuals, user guides, and analytical tools</li>
-                            <li>Collaborated across departments and with external companies, achieving 100% compliance with Apple QA standards</li>
-                            <li>Created comprehensive problem-solution log, significantly boosting team efficiency and achieving 95%+ CSAT score</li>
-                            <li>Engaged regularly in product training to maintain expertise in new launches and contribute to team effectiveness</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="mini-tag">Technical Support</span>
-                            <span class="mini-tag">Apple Ecosystem</span>
-                            <span class="mini-tag">QA Standards</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section" id="skills">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag"><i class="fas fa-code"></i> Skills</span>
-                <h2 class="section-title">My <span class="gradient-text">tech stack</span></h2>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-category glass-card reveal">
-                    <div class="skill-icon-wrapper">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Languages</h3>
-                    <div class="skill-tags">
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">TypeScript</span>
-                        <span class="tag">C#</span>
-                        <span class="tag">C/C++</span>
-                        <span class="tag">Java</span>
-                        <span class="tag">Python</span>
-                        <span class="tag">PHP</span>
-                        <span class="tag">Kotlin</span>
-                        <span class="tag">SQL</span>
-                    </div>
-                </div>
-
-                <div class="skill-category glass-card reveal">
-                    <div class="skill-icon-wrapper">
-                        <i class="fas fa-window-maximize"></i>
-                    </div>
-                    <h3>Frontend</h3>
-                    <div class="skill-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">Angular</span>
-                        <span class="tag">Vue</span>
-                        <span class="tag">HTML/CSS</span>
-                        <span class="tag">Bootstrap</span>
-                        <span class="tag">LESS/SCSS</span>
-                        <span class="tag">DevExtreme</span>
-                        <span class="tag">jQuery</span>
-                    </div>
-                </div>
-
-                <div class="skill-category glass-card reveal">
-                    <div class="skill-icon-wrapper">
-                        <i class="fas fa-server"></i>
-                    </div>
-                    <h3>Backend</h3>
-                    <div class="skill-tags">
-                        <span class="tag">Node.js</span>
-                        <span class="tag">Express.js</span>
-                        <span class="tag">ASP.NET Core</span>
-                        <span class="tag">Spring Boot</span>
-                        <span class="tag">SignalR</span>
-                        <span class="tag">GraphQL</span>
-                        <span class="tag">REST APIs</span>
-                        <span class="tag">gRPC</span>
-                    </div>
-                </div>
-
-                <div class="skill-category glass-card reveal">
-                    <div class="skill-icon-wrapper">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>Databases</h3>
-                    <div class="skill-tags">
-                        <span class="tag">SQL Server</span>
-                        <span class="tag">PostgreSQL</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">MongoDB</span>
-                        <span class="tag">Firebase</span>
-                        <span class="tag">LINQ</span>
-                    </div>
-                </div>
-
-                <div class="skill-category glass-card reveal">
-                    <div class="skill-icon-wrapper">
-                        <i class="fas fa-toolbox"></i>
-                    </div>
-                    <h3>Tools &amp; Platforms</h3>
-                    <div class="skill-tags">
-                        <span class="tag">Git/GitHub</span>
-                        <span class="tag">Visual Studio</span>
-                        <span class="tag">VS Code</span>
-                        <span class="tag">Docker</span>
-                        <span class="tag">Jira</span>
-                        <span class="tag">Azure</span>
-                        <span class="tag">AWS</span>
-                        <span class="tag">Electron</span>
-                    </div>
-                </div>
-
-                <div class="skill-category glass-card reveal">
-                    <div class="skill-icon-wrapper">
-                        <i class="fas fa-flask-vial"></i>
-                    </div>
-                    <h3>Testing &amp; ML</h3>
-                    <div class="skill-tags">
-                        <span class="tag">Cypress</span>
-                        <span class="tag">JUnit</span>
-                        <span class="tag">GTest</span>
-                        <span class="tag">PyTorch</span>
-                        <span class="tag">TensorFlow</span>
-                        <span class="tag">Splunk</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="section" id="projects">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag"><i class="fas fa-diagram-project"></i> Projects</span>
-                <h2 class="section-title">Featured <span class="gradient-text">work</span></h2>
-            </div>
-            <div class="projects-grid">
-                <a href="https://crownehr.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card glass-card reveal">
-                    <div class="project-preview">
-                        <div class="project-browser">
-                            <div class="browser-dots">
-                                <span></span><span></span><span></span>
-                            </div>
-                            <span class="browser-url">crownehr.netlify.app</span>
-                        </div>
-                        <div class="project-screenshot">
-                            <div class="project-screenshot-content">
-                                <i class="fas fa-globe"></i>
-                                <span>Crowne Human Resources Inc.</span>
-                            </div>
+                        <div class="frame-body">
+                            <span class="frame-kicker">Recruitment agency</span>
+                            <span class="frame-name">Crowne Human Resources</span>
+                            <span class="frame-lines"><i></i><i></i><i></i></span>
                         </div>
                     </div>
                     <div class="project-info">
-                        <div class="project-info-header">
-                            <h3>Crowne Human Resources Inc.</h3>
-                            <i class="fas fa-arrow-up-right-from-square project-link-icon"></i>
-                        </div>
-                        <p class="project-description">Designed and developed a full business website for a DMW-licensed international manpower recruitment agency. Features industry specialization pages, partner showcases, testimonials, photo galleries, and a multi-page recruitment services flow.</p>
-                        <div class="project-tags">
-                            <span class="mini-tag">React</span>
-                            <span class="mini-tag">Next.js</span>
-                            <span class="mini-tag">Responsive Design</span>
-                            <span class="mini-tag">SEO</span>
-                        </div>
+                        <p class="project-kind">Client website &middot; Design &amp; build</p>
+                        <h3 class="project-title">
+                            Crowne Human Resources Inc.
+                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                        </h3>
+                        <p class="project-desc">A full business website for a DMW-licensed international recruitment agency: industry specialization pages, partner showcases, testimonials, photo galleries and a multi-page recruitment services flow.</p>
+                        <ul class="stack" aria-label="Technologies">
+                            <li>React</li><li>Next.js</li><li>Responsive design</li><li>SEO</li>
+                        </ul>
                     </div>
                 </a>
-            </div>
-            <div class="projects-cta reveal">
-                <p>Need a modern website for your business? <a href="#contact" class="inline-link">Let's talk <i class="fas fa-arrow-right"></i></a></p>
-            </div>
-        </div>
-    </section>
 
-    <!-- Achievements -->
-    <section class="section" id="achievements">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag"><i class="fas fa-trophy"></i> Achievements</span>
-                <h2 class="section-title">Highlights &amp; <span class="gradient-text">accomplishments</span></h2>
+                <p class="projects-note reveal">Need a fast, well-built website for your business? <a href="#contact" class="text-link">Let's talk.</a></p>
             </div>
-            <div class="achievements-grid">
-                <div class="achievement-card glass-card reveal">
-                    <div class="achievement-icon"><i class="fas fa-medal"></i></div>
-                    <div class="achievement-content">
-                        <h3>Dean's Honour Roll</h3>
-                        <p>Fanshawe College</p>
-                    </div>
-                </div>
-                <div class="achievement-card glass-card reveal">
-                    <div class="achievement-icon"><i class="fas fa-bolt"></i></div>
-                    <div class="achievement-content">
-                        <h3>70% Backend Performance Boost</h3>
-                        <p>Plexus International</p>
-                    </div>
-                </div>
-                <div class="achievement-card glass-card reveal">
-                    <div class="achievement-icon"><i class="fas fa-star"></i></div>
-                    <div class="achievement-content">
-                        <h3>95%+ Customer Satisfaction</h3>
-                        <p>Transcom / Apple Support</p>
-                    </div>
-                </div>
-                <div class="achievement-card glass-card reveal">
-                    <div class="achievement-icon"><i class="fas fa-check-double"></i></div>
-                    <div class="achievement-content">
-                        <h3>1,500+ Incidents Resolved</h3>
-                        <p>Western University</p>
-                    </div>
-                </div>
-                <div class="achievement-card glass-card reveal">
-                    <div class="achievement-icon"><i class="fas fa-bug-slash"></i></div>
-                    <div class="achievement-content">
-                        <h3>60% Bug Backlog Reduction</h3>
-                        <p>Plexus International</p>
-                    </div>
-                </div>
-                <div class="achievement-card glass-card reveal">
-                    <div class="achievement-icon"><i class="fas fa-headset"></i></div>
-                    <div class="achievement-content">
-                        <h3>1,000+ Customer Issues Resolved</h3>
-                        <p>Transcom / Apple Support</p>
-                    </div>
-                </div>
-                <div class="achievement-card glass-card reveal">
-                    <div class="achievement-icon"><i class="fas fa-shield-halved"></i></div>
-                    <div class="achievement-content">
-                        <h3>100% Apple QA Compliance</h3>
-                        <p>Transcom</p>
-                    </div>
-                </div>
-                <div class="achievement-card glass-card reveal">
-                    <div class="achievement-icon"><i class="fas fa-tasks"></i></div>
-                    <div class="achievement-content">
-                        <h3>100+ Jira Tickets Managed</h3>
-                        <p>Plexus International</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Education -->
-    <section class="section" id="education">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag"><i class="fas fa-graduation-cap"></i> Education</span>
-                <h2 class="section-title">Academic <span class="gradient-text">background</span></h2>
-            </div>
-            <div class="edu-cards">
-                <div class="edu-card glass-card reveal">
-                    <div class="edu-icon-wrapper">
-                        <img src="img/western-university-logo.svg" alt="Western University logo" width="96" height="96" loading="lazy" />
-                    </div>
-                    <div class="edu-details">
-                        <h3>Bachelor of Science in Computer Science</h3>
-                        <p class="edu-school"><i class="fas fa-map-marker-alt"></i> Western University — London, Ontario</p>
-                        <p class="edu-year"><i class="fas fa-calendar"></i> 2025 — 2027</p>
-                    </div>
+        <!-- Skills -->
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num">03</span>
+                    <h2 id="skills-title" class="section-title">Toolkit</h2>
                 </div>
-                <div class="edu-card glass-card reveal">
-                    <div class="edu-icon-wrapper edu-icon-light">
-                        <img src="img/fanshawe-college-logo.png" alt="Fanshawe College logo" width="96" height="96" loading="lazy" />
+
+                <dl class="skills reveal">
+                    <div class="skill-row">
+                        <dt>Languages</dt>
+                        <dd>TypeScript, JavaScript, Python, Java, C#, C/C++, Go, SQL, Kotlin, PHP, Bash</dd>
                     </div>
-                    <div class="edu-details">
-                        <h3>Advanced Diploma in Computer Programming and Analysis (Co-op)</h3>
-                        <p class="edu-school"><i class="fas fa-map-marker-alt"></i> Fanshawe College — London, Ontario</p>
-                        <p class="edu-year"><i class="fas fa-calendar"></i> 2022 — 2025</p>
-                        <div class="edu-badge">
-                            <i class="fas fa-award"></i> Dean's Honour Roll
+                    <div class="skill-row">
+                        <dt>Frontend &amp; mobile</dt>
+                        <dd>React, Next.js, Angular, Vue, Redux, React Native, Electron, HTML5, CSS3, Tailwind CSS</dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Backend</dt>
+                        <dd>Node.js, Express, NestJS, ASP.NET Core, Spring Boot, FastAPI, Django, REST, GraphQL, gRPC</dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Databases</dt>
+                        <dd>PostgreSQL, MySQL, SQL Server, SQLite, MongoDB, Redis, Firebase, Prisma, Entity Framework</dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Cloud &amp; DevOps</dt>
+                        <dd>AWS (EC2, Lambda, S3, RDS, ECS), Azure, GCP, Docker, Kubernetes, Terraform, Linux</dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>AI &amp; data</dt>
+                        <dd>LLM APIs (OpenAI, Anthropic), RAG, prompt engineering, LangChain, vector databases, PyTorch</dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Testing &amp; security</dt>
+                        <dd>Jest, Cypress, Playwright, xUnit, JUnit, TDD, OAuth 2.0, JWT, RBAC, MFA</dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Architecture</dt>
+                        <dd>Microservices, Apache Kafka, WebSockets, system design, OOP, data structures &amp; algorithms</dd>
+                    </div>
+                    <div class="skill-row">
+                        <dt>Practices</dt>
+                        <dd>Git, GitHub Actions, CI/CD, Agile/Scrum, Jira, Splunk, Power BI, technical SEO, Microsoft 365</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section" id="education" aria-labelledby="education-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num">04</span>
+                    <h2 id="education-title" class="section-title">Education</h2>
+                </div>
+
+                <ul class="schools">
+                    <li class="school reveal">
+                        <div class="school-logo school-logo-western">
+                            <img src="img/western-university-logo.svg" alt="Western University logo" width="72" height="72" loading="lazy" />
+                        </div>
+                        <div class="school-body">
+                            <h3>Western University</h3>
+                            <p>Bachelor of Science in Computer Science</p>
+                            <p class="school-note">Degree completion for diploma graduates</p>
+                        </div>
+                        <p class="school-date">Sep 2025 &ndash; Apr 2026</p>
+                    </li>
+                    <li class="school reveal">
+                        <div class="school-logo school-logo-light">
+                            <img src="img/fanshawe-college-logo.png" alt="Fanshawe College logo" width="72" height="72" loading="lazy" />
+                        </div>
+                        <div class="school-body">
+                            <h3>Fanshawe College</h3>
+                            <p>Advanced Diploma in Computer Programming and Analysis (Co-op)</p>
+                            <p class="school-note school-honour">Dean's Honour List</p>
+                        </div>
+                        <p class="school-date">Jan 2022 &ndash; Aug 2025</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num">05</span>
+                    <h2 id="contact-title" class="section-title">Contact</h2>
+                </div>
+                <div class="contact-panel reveal">
+                    <div class="contact-pitch">
+                        <p class="contact-heading">Let's build something <em>together.</em></p>
+                        <p class="contact-sub">I'm open to full-time roles and freelance projects. Email is the best way to reach me.</p>
+                        <div class="contact-actions">
+                            <a href="mailto:essamfahmy1@outlook.com" class="btn btn-primary">
+                                Email me
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                            </a>
+                            <button type="button" class="btn btn-ghost" id="copyEmail" data-email="essamfahmy1@outlook.com">
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                                <span>Copy email</span>
+                            </button>
                         </div>
                     </div>
+                    <ul class="contact-list">
+                        <li>
+                            <a href="mailto:essamfahmy1@outlook.com" class="contact-row">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">essamfahmy1@outlook.com</span>
+                                <svg class="contact-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/essamfahmy" target="_blank" rel="noopener noreferrer" class="contact-row">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-value">in/essamfahmy</span>
+                                <svg class="contact-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <div class="contact-row">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">London, Ontario, Canada</span>
+                            </div>
+                        </li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Contact -->
-    <section class="section" id="contact">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag"><i class="fas fa-envelope"></i> Contact</span>
-                <h2 class="section-title">Let's <span class="gradient-text">work together</span></h2>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-text reveal">
-                    <p class="contact-intro">Have a project in mind or want to discuss opportunities? I'd love to hear from you. Let's build something great together.</p>
-                </div>
-                <div class="contact-cards reveal">
-                    <a href="mailto:essamfahmy1@outlook.com" class="contact-card glass-card">
-                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-                        <div>
-                            <span class="contact-label">Email</span>
-                            <span class="contact-value">essamfahmy1@outlook.com</span>
-                        </div>
-                        <i class="fas fa-arrow-right contact-arrow"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/essamfahmy" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
-                        <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
-                        <div>
-                            <span class="contact-label">LinkedIn</span>
-                            <span class="contact-value">linkedin.com/in/essamfahmy</span>
-                        </div>
-                        <i class="fas fa-arrow-right contact-arrow"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer class="footer">
         <div class="container footer-inner">
-            <div class="footer-left">
-                <span class="footer-logo">EF<span class="logo-dot"></span></span>
-                <p>&copy; <script>document.write(new Date().getFullYear())</script> Essam Fahmy</p>
-            </div>
-            <div class="footer-links">
-                <a href="#about">About</a>
-                <a href="#experience">Experience</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="footer-social">
-                <a href="https://www.linkedin.com/in/essamfahmy" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-                <a href="mailto:essamfahmy1@outlook.com" aria-label="Email">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
+            <p>&copy; <span id="year">2026</span> Essam Fahmy</p>
+            <a href="#top" class="text-link">Back to top &uarr;</a>
         </div>
     </footer>
 
-    <script src="js/index.js"></script>
+    <script src="js/index.js" defer></script>
 </body>
 </html>
