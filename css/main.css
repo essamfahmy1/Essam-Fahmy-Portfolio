@@ -786,9 +786,30 @@ a.contact-row:hover .contact-arrow { transform: translate(2px, -2px); }
         border-bottom: 0;
     }
 
-    .hero-grid { grid-template-columns: 1fr; }
-    .hero-photo { order: -1; width: 132px; }
-    .hero-photo figcaption { display: none; }
+    .hero { padding-top: calc(var(--nav-h) + 40px); }
+    .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    .hero-photo {
+        order: -1;
+        width: auto;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+    }
+    .hero-photo img {
+        width: 88px;
+        height: 88px;
+        flex-shrink: 0;
+        aspect-ratio: 1;
+        object-position: 50% 22%;
+        border-radius: 50%;
+    }
+    .hero-photo figcaption {
+        margin-top: 0;
+        font-family: var(--sans);
+        font-size: 13.5px;
+        line-height: 1.45;
+        color: var(--ink-2);
+    }
 
     .school { grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 20px; }
     .school-logo { width: 56px; height: 56px; }
