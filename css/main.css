@@ -430,6 +430,21 @@ em {
 }
 .project:hover { border-color: var(--line-strong); }
 
+.projects { display: grid; gap: 20px; }
+
+/* Pulsewave mock uses that site's own dark + lime palette */
+.project .project-frame--pulsewave {
+    background: #07070c;
+    border-color: #1d1d2a;
+    color: #f5f5fa;
+}
+.project .project-frame--pulsewave .frame-bar { border-color: #1d1d2a; }
+.project .project-frame--pulsewave .frame-dots i { background: #2a2a3a; }
+.project .project-frame--pulsewave .frame-url { color: #9d9db5; }
+.project .project-frame--pulsewave .frame-kicker { color: #d4ff3a; }
+.project .project-frame--pulsewave .frame-lines i { background: #1d1d2a; }
+.project .project-frame--pulsewave .frame-lines i:first-child { background: #d4ff3a; width: 34%; }
+
 .project-frame {
     margin: 28px 0 0 28px;
     border: 1px solid var(--line);
